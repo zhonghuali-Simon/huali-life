@@ -533,6 +533,28 @@
       "evidence": [],
       "generatedAt": "2026-12-01T10:52:44+08:00",
       "png": "tips/2026-12-01.png"
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "cat": "fit",
+      "sourceDate": "2026-12-02",
+      "sourceTitle": "训练前咖啡因剂量公式：体重×3—6mg/kg，提前45—60分钟",
+      "title": "训练前咖啡因怎么喝？按体重算",
+      "one": "咖啡因按体重3–6mg/kg、训练前45–60分钟摄入增益最佳，过量反而心慌。",
+      "points": [
+        "公式：体重kg×3–6mg，训练前45–60分钟喝；新手取下限",
+        "70kg男性≈210–420mg，折合1–2大杯美式",
+        "下午晚训注意半衰期约5h，剂量宁低勿高以免睡不着"
+      ],
+      "caution": "超6mg/kg收益递减，心悸与失眠风险上升",
+      "evidence": [
+        {
+          "title": "Caffeine and Exercise - Examine",
+          "url": "https://examine.com/supplements/caffeine/"
+        }
+      ],
+      "generatedAt": "2026-12-03T10:55:08+08:00",
+      "png": "tips/2026-12-03.png"
     }
   }
 }
