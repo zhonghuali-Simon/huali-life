@@ -555,6 +555,28 @@
       ],
       "generatedAt": "2026-12-03T10:55:08+08:00",
       "png": "tips/2026-12-03.png"
+    },
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "cat": "look",
+      "sourceDate": "2026-12-02",
+      "sourceTitle": "买羽绒服先看蓬松度：600起步，别只摸厚薄",
+      "title": "买羽绒服先看蓬松度，别只摸厚薄",
+      "one": "保暖看蓬松度（fill power）：通勤600+、户外700+，同保暖更轻更利落。",
+      "points": [
+        "蓬松度=每盎司羽绒膨胀体积，数字越大同重量越暖",
+        "600-650通勤够用；700+户外久站；900级属高山轻量",
+        "只标克重不标蓬松度的直接跳过，含绒量≥90%且标称清晰才谈价"
+      ],
+      "caution": "蓬松度≠保暖全部，充绒量、面料防风性也影响体感；瘦身形选细缝格更贴身。",
+      "evidence": [
+        {
+          "title": "What Is Down Fill Power? - REI Expert Advice",
+          "url": "https://www.rei.com/learn/expert-advice/what-is-down-fill-power.html"
+        }
+      ],
+      "generatedAt": "2026-12-04T11:24:12+08:00",
+      "png": "tips/2026-12-04.png"
     }
   }
 }
